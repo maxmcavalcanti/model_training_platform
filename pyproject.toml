@@ -4,13 +4,13 @@ version = "0.1.0"
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "alembic>=1.20.1",
-    "holidays>=0.108",
+    "holidays>=0.109",
     "httpx>=0.28.1",
     "pandas>=3.1.1",
-    "pandera>=0.35.0",
-    "psycopg[binary]>=3.3.8",
+    "pandera>=0.36.0",
+    "psycopg[binary]>=3.3.9",
     "pyarrow>=26.0.1",
-    "sqlalchemy>=2.1.8",
+    "sqlalchemy>=2.1.9",
     "tzdata>=2026.6",
 ]
 
@@ -50,7 +50,7 @@ markers = ["db: needs Postgres, see AGENTS.md, Commands"]
 [dependency-groups]
 dev = [
     "pytest>=9.2.0",
-    "pyyaml>=6.0.3",
-    "ruff>=0.17.4",
-    "zizmor>=1.32.0",
+    "pyyaml>=6.0.4",
+    "ruff>=0.17.6",
+    "zizmor>=1.33.1",
 ]
